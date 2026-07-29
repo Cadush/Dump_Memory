@@ -1,4 +1,4 @@
-# memacq — aquisição de memória para perícia (Linux)
+# memacq - dump de memória para linux.
 
 Ferramenta de aquisição forense de memória em Go puro, sem dependências
 externas. Gera imagem + hash de custódia + índice de segmentos + metadados +
