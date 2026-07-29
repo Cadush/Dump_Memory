@@ -1,0 +1,14 @@
+# Binário compilado
+/memacq
+
+# Evidência: dumps contêm credenciais, chaves e sessões.
+# Nunca versione. Nunca envie para repositório remoto.
+/evidence/
+*.raw
+*.raw.gz
+*.sha256
+*.segments.json
+*.metadata.json
+*.report.json
+*.report.txt
+*.log
